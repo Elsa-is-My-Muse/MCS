@@ -1,5 +1,7 @@
 # 许可适用范围
 
+[English](README.en.md)
+
 本次授权只覆盖 [PUBLIC_FILES.json](../PUBLIC_FILES.json) 中贡献者有权授权的公开内容：
 
 - 原创 Python、HTML/CSS/JavaScript、测试、合成场景 / 参考结果 JSON 及项目配置：**MIT**，见 [MIT.txt](MIT.txt) 与根目录 [LICENSE](../LICENSE)。

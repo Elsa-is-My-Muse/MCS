@@ -1,5 +1,7 @@
 # MCS 软件与资料的 GitHub 提交流程
 
+[English](GITHUB_PUBLISHING.en.md)
+
 公开仓库：[Elsa-is-My-Muse/MCS](https://github.com/Elsa-is-My-Muse/MCS)。在线资料库：[GitHub Pages](https://elsa-is-my-muse.github.io/MCS/)，部署源为 `main` 分支根目录。
 
 本项目公开范围是软件、原创说明、MCS 学习笔记和带来源的市场资料索引。厂商原文以链接呈现，标准原文和私有硬件继续留在本地。范围以 [公开文件白名单](../PUBLIC_FILES.json) 为准。

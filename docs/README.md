@@ -1,5 +1,7 @@
 # 软件资料导航
 
+[English](README.en.md)
+
 ## 先找能运行的内容
 
 - [可视化实验台](../software/demo.html)：正常、限功率、故障恢复与手动操作。

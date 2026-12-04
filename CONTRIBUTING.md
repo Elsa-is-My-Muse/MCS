@@ -1,5 +1,7 @@
 # 软件贡献指南
 
+[English](CONTRIBUTING.en.md)
+
 本仓库只接收可公开的原创离线软件、维护工具、合成场景、测试和软件说明。请先看 [公开范围](docs/PUBLIC_SCOPE.md)、[软件边界](software/README.md) 和 [许可](LICENSES/README.md)。
 
 1. 用 Issue 说明问题、影响、复现步骤和预期行为；不要附硬件、标准、客户资料或秘密信息。

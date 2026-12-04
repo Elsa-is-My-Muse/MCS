@@ -8,63 +8,81 @@
       "publisher": "CharIN",
       "title": "Truck & Bus / MCS background",
       "url": "https://www.charin.global/industries/truck-bus/",
-      "kind": "industry_organization"
+      "kind": "industry_organization",
+      "publisher_en": "CharIN",
+      "title_en": "Truck & Bus / MCS background"
     },
     {
       "id": "vector",
       "publisher": "Vector",
       "title": "vSECC.MCS",
       "url": "https://www.vector.com/en/product/vsecc-mcs/",
-      "kind": "manufacturer"
+      "kind": "manufacturer",
+      "publisher_en": "Vector",
+      "title_en": "vSECC.MCS"
     },
     {
       "id": "vector-series",
       "publisher": "Vector",
       "title": "Vector Launches Communication Controller for Megawatt Charging into Series Production",
       "url": "https://www.vector.com/en/company/press/press-releases/vector-launches-communication-controller-for-megawatt-charging-into-series-production/",
-      "kind": "manufacturer_announcement"
+      "kind": "manufacturer_announcement",
+      "publisher_en": "Vector",
+      "title_en": "Vector Launches Communication Controller for Megawatt Charging into Series Production"
     },
     {
       "id": "adv-spcc",
       "publisher": "ADVANTICS",
       "title": "ADM-CS-SPCC technical data",
       "url": "https://documentation.advantics.fr/adm-cs-spcc/introduction.html",
-      "kind": "manufacturer"
+      "kind": "manufacturer",
+      "publisher_en": "ADVANTICS",
+      "title_en": "ADM-CS-SPCC technical data"
     },
     {
       "id": "adv-spcc-store",
       "publisher": "ADVANTICS",
       "title": "Single Pistol Charge Controller",
       "url": "https://store.advantics.fr/charge-controllers/50-21-charge-station-controller.html",
-      "kind": "manufacturer_store"
+      "kind": "manufacturer_store",
+      "publisher_en": "ADVANTICS",
+      "title_en": "Single Pistol Charge Controller"
     },
     {
       "id": "adv-mevc",
       "publisher": "ADVANTICS",
       "title": "ADM-CS-MEVC technical data",
       "url": "https://documentation.advantics.fr/adm-cs-mevc/introduction.html",
-      "kind": "manufacturer"
+      "kind": "manufacturer",
+      "publisher_en": "ADVANTICS",
+      "title_en": "ADM-CS-MEVC technical data"
     },
     {
       "id": "adv-mevc-store",
       "publisher": "ADVANTICS",
       "title": "MCS Electric Vehicle Charge Controller",
       "url": "https://store.advantics.fr/charge-controllers/51-20-ev-charge-controller-ccs.html",
-      "kind": "manufacturer_store"
+      "kind": "manufacturer_store",
+      "publisher_en": "ADVANTICS",
+      "title_en": "MCS Electric Vehicle Charge Controller"
     },
     {
       "id": "drop-secc",
       "publisher": "CODICO",
       "title": "DB-SECC-602 DC EVSE Charging Controller for MCS",
       "url": "https://www.codico.com/de/db-secc-602-dc-evse-charging-controller-for-mcs",
-      "kind": "distributor"
+      "kind": "distributor",
+      "publisher_en": "CODICO",
+      "title_en": "DB-SECC-602 DC EVSE Charging Controller for MCS"
     },
     {
       "id": "drop-evcc",
       "publisher": "Dropbeats",
       "title": "DB EVCC 560",
       "url": "https://www.drop-beats.com/products_detail/26.html",
-      "kind": "manufacturer"
+      "kind": "manufacturer",
+      "publisher_en": "Dropbeats",
+      "title_en": "DB EVCC 560"
     },
     {
       "id": "chargebyte",
@@ -72,7 +90,9 @@
       "title": "Stand-alone Charge Controller for Megawatt Charging in Heavy-duty Vehicles",
       "url": "https://chargebyte.com/artikel/chargebyte-at-act-expo-stand-alone-charge-controller-for-megawatt-charging-in-heavy-duty-vehicles",
       "kind": "manufacturer_announcement",
-      "published_on": "2026-04-29"
+      "published_on": "2026-04-29",
+      "publisher_en": "chargebyte",
+      "title_en": "Stand-alone Charge Controller for Megawatt Charging in Heavy-duty Vehicles"
     },
     {
       "id": "schargenet",
@@ -80,7 +100,9 @@
       "title": "mSECC: An intelligent communication platform designed for the second-generation SECC systems in the industry.",
       "url": "https://www.schargenet.com/article/msecc-an-intelligent-communication-platform-designed-for-the-second-generation-secc-systems-in-the-industry.html",
       "kind": "manufacturer",
-      "published_on": "2026-07-28"
+      "published_on": "2026-07-28",
+      "publisher_en": "Schargenet",
+      "title_en": "mSECC: An intelligent communication platform designed for the second-generation SECC systems in the industry."
     },
     {
       "id": "wattwell",
@@ -88,42 +110,54 @@
       "title": "EVI-Cx-Ax datasheet revAK, revision 2024-11",
       "url": "https://wattandwell.com/app/uploads/EVI-Cx-Ax-datasheet.pdf",
       "kind": "manufacturer_public_document",
-      "document_revision": "2024-11"
+      "document_revision": "2024-11",
+      "publisher_en": "Watt & Well",
+      "title_en": "EVI-Cx-Ax datasheet revAK, revision 2024-11"
     },
     {
       "id": "yineng",
       "publisher": "深圳宜能科技",
       "title": "MCS System SECC/EVCC",
       "url": "https://www.yineng9.com/en/product/29",
-      "kind": "manufacturer"
+      "kind": "manufacturer",
+      "publisher_en": "Shenzhen Yineng Technology",
+      "title_en": "MCS System SECC/EVCC"
     },
     {
       "id": "emobility",
       "publisher": "杭州亿沐新能源",
       "title": "产品中心 / MCS 兆瓦超充",
       "url": "https://www.emobilitytech.cn/products.html",
-      "kind": "manufacturer"
+      "kind": "manufacturer",
+      "publisher_en": "Hangzhou E-Mobility Technology",
+      "title_en": "Product catalogue / MCS megawatt charging"
     },
     {
       "id": "maiyuxin",
       "publisher": "迈宇新",
       "title": "EVCC充电控制模块MCS 兆瓦充电通信控制器 车载EVCC通信控制单元",
       "url": "https://www.maiyuxin.com/products-detail_mcs-evcc-charging-communication-controller.html",
-      "kind": "supplier"
+      "kind": "supplier",
+      "publisher_en": "Maiyuxin",
+      "title_en": "Vehicle-side EVCC module for MCS megawatt charging"
     },
     {
       "id": "gigawatt",
       "publisher": "深圳市吉瓦特科技",
       "title": "TransX-SE-MCS",
       "url": "https://www.szgigawatt.com/ProDetail.aspx?ProId=40",
-      "kind": "manufacturer"
+      "kind": "manufacturer",
+      "publisher_en": "Shenzhen Gigawatt",
+      "title_en": "TransX-SE-MCS"
     },
     {
       "id": "gigawatt-contact",
       "publisher": "深圳市吉瓦特科技",
       "title": "联系我们 / 官方公众号入口",
       "url": "https://www.szgigawatt.com/Contact.aspx?ClassID=23",
-      "kind": "manufacturer"
+      "kind": "manufacturer",
+      "publisher_en": "Shenzhen Gigawatt",
+      "title_en": "Contact / official WeChat account"
     }
   ],
   "controllers": [
@@ -143,7 +177,10 @@
       ],
       "notes": "厂商已有量产公告；具体版本、交期和项目互操作需另外确认。",
       "reviewed_on": "2026-12-04",
-      "independently_tested": false
+      "independently_tested": false,
+      "vendor_en": "Vector",
+      "summary_en": "The manufacturer identifies this as an MCS charger-side controller and specifies 10BASE-T1S communication.",
+      "notes_en": "Series production has been announced. Confirm the actual firmware, delivery date and interoperability for the intended project."
     },
     {
       "id": "advantics-spcc",
@@ -161,7 +198,10 @@
       ],
       "notes": "技术支持已确认；商城仍将状态与 MCS 标准发布关联，不能改写为无条件现货量产。",
       "reviewed_on": "2026-12-04",
-      "independently_tested": false
+      "independently_tested": false,
+      "vendor_en": "ADVANTICS",
+      "summary_en": "Official technical documentation specifies MCS and 10BASE-T1S; the store describes the product as pre-production.",
+      "notes_en": "The store still links the delivery status to publication of the MCS standard. Do not describe this as unconditional production stock."
     },
     {
       "id": "advantics-mevc",
@@ -179,7 +219,10 @@
       ],
       "notes": "具体 PnC 能力、软件版本和交期需按供货版本核对。",
       "reviewed_on": "2026-12-04",
-      "independently_tested": false
+      "independently_tested": false,
+      "vendor_en": "ADVANTICS",
+      "summary_en": "Official vehicle controller documentation and the store explicitly identify MCS charging support.",
+      "notes_en": "Confirm PnC features, the software version and lead time for the version being supplied."
     },
     {
       "id": "dropbeats-secc602",
@@ -196,7 +239,10 @@
       ],
       "notes": "待补厂商公开产品页或书面确认；不镜像带保密标记的资料，不将分销商页面当作独立互操作证据。",
       "reviewed_on": "2026-12-04",
-      "independently_tested": false
+      "independently_tested": false,
+      "vendor_en": "Dropbeats",
+      "summary_en": "A public distributor product page lists an MCS charger-side controller under this model.",
+      "notes_en": "Manufacturer confirmation is still needed. Do not mirror documents marked confidential or treat a distributor listing as independent interoperability evidence."
     },
     {
       "id": "dropbeats-evcc560",
@@ -213,7 +259,10 @@
       ],
       "notes": "产品页列出 CCS 与 MCS；量产日期、交期及认证范围未在本调研中确认。",
       "reviewed_on": "2026-12-04",
-      "independently_tested": false
+      "independently_tested": false,
+      "vendor_en": "Dropbeats",
+      "summary_en": "The manufacturer explicitly lists vehicle-side MCS, 10BASE-T1S, ID and CE communication.",
+      "notes_en": "The page lists CCS and MCS. This survey has not confirmed a production date, lead time or certification scope."
     },
     {
       "id": "chargebyte-ccl-mcs",
@@ -230,7 +279,10 @@
       ],
       "notes": "公告为开放预订；该产品属于 EVCC，不应归入 SECC。后续交付状态需厂商确认。",
       "reviewed_on": "2026-12-04",
-      "independently_tested": false
+      "independently_tested": false,
+      "vendor_en": "chargebyte",
+      "summary_en": "The official announcement dated 2026-04-29 describes an MCS communication controller for heavy-duty vehicles.",
+      "notes_en": "The announcement opens pre-orders. This is an EVCC, not a SECC. Ask the manufacturer for the subsequent delivery status."
     },
     {
       "id": "schargenet-msecc",
@@ -247,7 +299,10 @@
       ],
       "notes": "MCS 物理通信模块属于配置选项，订购时须确认实际模块与软件版本。",
       "reviewed_on": "2026-12-04",
-      "independently_tested": false
+      "independently_tested": false,
+      "vendor_en": "Schargenet (Nanjing Jichong)",
+      "summary_en": "The official article explicitly lists ISO 15118-20 MCS and 10BASE-T1S support.",
+      "notes_en": "The MCS physical communication module is a configuration option. Confirm the selected module and software version when ordering."
     },
     {
       "id": "wattwell-evi-mcs",
@@ -264,7 +319,10 @@
       ],
       "notes": "引用版本修订日期为 2024-11；不能把该历史文档当作 2026-12 的现货或量产确认。",
       "reviewed_on": "2026-12-04",
-      "independently_tested": false
+      "independently_tested": false,
+      "vendor_en": "Watt & Well",
+      "summary_en": "The public revAK datasheet includes an MCS extension but labels the MCS charging point as under development.",
+      "notes_en": "The cited document revision is 2024-11. It cannot establish stock availability or production status in December 2026."
     },
     {
       "id": "yineng-mcs",
@@ -282,7 +340,10 @@
       ],
       "notes": "具体订货型号、标准基线与交付状态需要分别确认，不能用普通 YN-SECC/EVCC 型号替代。",
       "reviewed_on": "2026-12-04",
-      "independently_tested": false
+      "independently_tested": false,
+      "vendor_en": "Shenzhen Yineng Technology",
+      "summary_en": "The MCS product family on the official site includes both vehicle-side and charger-side products, 10BASE-T1S and ISO 15118-20.",
+      "notes_en": "Confirm the actual order codes, protocol baseline and delivery status separately. Ordinary YN-SECC or EVCC model names are not substitutes for a specific MCS model."
     },
     {
       "id": "emobility-secc-mcs",
@@ -299,7 +360,10 @@
       ],
       "notes": "目录条目可确认型号和用途；量产状态、具体固件与互操作对象待确认。",
       "reviewed_on": "2026-12-04",
-      "independently_tested": false
+      "independently_tested": false,
+      "vendor_en": "Hangzhou E-Mobility Technology",
+      "summary_en": "The official product catalogue lists this MCS charger-side controller.",
+      "notes_en": "The catalogue identifies the model and role. Confirm production status, firmware and interoperability partners separately."
     },
     {
       "id": "emobility-evcc-mcs",
@@ -316,7 +380,10 @@
       ],
       "notes": "目录条目可确认型号和用途；量产状态、具体固件与互操作对象待确认。",
       "reviewed_on": "2026-12-04",
-      "independently_tested": false
+      "independently_tested": false,
+      "vendor_en": "Hangzhou E-Mobility Technology",
+      "summary_en": "The official product catalogue lists this MCS vehicle-side controller, ISO 15118-20 and 10BASE-T1S.",
+      "notes_en": "The catalogue identifies the model and role. Confirm production status, firmware and interoperability partners separately."
     },
     {
       "id": "maiyuxin-mcs-evcc",
@@ -333,7 +400,10 @@
       ],
       "notes": "页面标题是产品名称，尚未确认独立订货编号及原制造商归属；不将其等同于已验证量产型号。",
       "reviewed_on": "2026-12-04",
-      "independently_tested": false
+      "independently_tested": false,
+      "vendor_en": "Maiyuxin",
+      "summary_en": "The supplier product page explicitly describes a vehicle-side MCS controller and 10BASE-T1S.",
+      "notes_en": "The page title is a product name. A separate order code and original manufacturer have not been confirmed; do not treat the listing as a validated production model."
     },
     {
       "id": "gigawatt-transx-se-mcs",
@@ -350,7 +420,10 @@
       ],
       "notes": "可确认官网已发布；量产、交期和 MCS 专用 EVCC 尚未确认，普通 TransX-EV 不自动计入。",
       "reviewed_on": "2026-12-04",
-      "independently_tested": false
+      "independently_tested": false,
+      "vendor_en": "Shenzhen Gigawatt",
+      "summary_en": "The dedicated official model page specifies charger-side MCS, 10BASE-T1S and ISO 15118-20.",
+      "notes_en": "The product has been published on the official site. Production status, lead time and a dedicated MCS EVCC remain unconfirmed; ordinary TransX-EV products are not automatically counted."
     },
     {
       "id": "kaimai-pending",
@@ -363,7 +436,15 @@
       "source_ids": [],
       "notes": "保留线索；不推断其没有产品，也不把凯迈测控等近似名称未经核对就认定为同一公司。",
       "reviewed_on": "2026-12-04",
-      "independently_tested": false
+      "independently_tested": false,
+      "vendor_en": "Kaimai",
+      "summary_en": "An MCS supplier lead provided by the maintainer; the exact WeChat article, model and company identity have not yet been verified.",
+      "notes_en": "Keep this as a lead. Lack of evidence does not mean there is no product. Do not identify similarly named companies as the same entity without confirmation."
     }
-  ]
+  ],
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "translation_note": "Fields ending in _en translate the original Chinese notes. IDs, roles, source URLs, evidence, availability and review dates are shared."
 }

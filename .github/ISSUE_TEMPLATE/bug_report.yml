@@ -1,24 +1,24 @@
 name: 软件问题 / Bug
-description: 只报告公开软件工具问题，不附硬件、标准或敏感材料。
+description: 软件、页面或翻译问题 / Software, page or translation issue
 title: "[Bug] "
 body:
   - type: input
     id: version
     attributes:
-      label: 工具 / Python / 操作系统版本
+      label: 提交、Python、系统和界面语言 / Commit, Python, OS and UI language
     validations:
       required: true
   - type: textarea
     id: reproduction
     attributes:
-      label: 最小复现、预期与实际结果
-      description: 使用虚构的非敏感样例，不上传任何私有设计或标准材料。
+      label: 复现步骤、预期与实际结果 / Steps, expected and actual result
+      description: 使用合成数据，不上传私有设计或标准资料。 / Use synthetic data; omit private designs and standard text.
     validations:
       required: true
   - type: checkboxes
     id: boundary
     attributes:
-      label: 公开边界
+      label: 公开范围 / Public scope
       options:
-        - label: 不含硬件、设计派生数据、标准全文/截图、客户资料或密钥。
+        - label: 不含硬件、标准全文、客户资料或密钥。 / No hardware, full standards, customer data or secrets.
           required: true

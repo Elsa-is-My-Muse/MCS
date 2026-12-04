@@ -93,7 +93,7 @@ def run_checks(root: Path = ROOT, staged: bool = False, check_portal: bool = Tru
         for issue in content_problems(text):
             errors.append(relative + ": " + issue)
         targets = markdown_links(text) if relative.endswith(".md") else []
-        if relative.endswith(".html") and relative != "tools/portal_template.html":
+        if relative.endswith(".html") and relative not in {"tools/portal_template.html", "tools/demo_template.html"}:
             parser = HTMLLinks()
             parser.feed(text)
             targets.extend(parser.links)
@@ -106,13 +106,14 @@ def run_checks(root: Path = ROOT, staged: bool = False, check_portal: bool = Tru
                     targets.extend(parser.links)
         for target in targets:
             links += 1
-            issue = link_problem(root, relative if relative != "index.html" else "index.html", target, allowed)
+            issue = link_problem(root, relative, target, allowed)
             if issue:
                 errors.append(relative + ": " + issue)
     if check_portal:
-        from build_portal import build_html
-        if public_text(root, "index.html", paths) != build_html(root):
-            errors.append("Stale public portal: run python tools/build_portal.py")
+        from build_portal import generated_pages
+        for page, expected in generated_pages(root).items():
+            if public_text(root, page, paths) != expected:
+                errors.append("Stale public page: " + page + "; run python tools/build_portal.py")
     history = git_bytes(root, "rev-list", "--objects", "--all")
     history_paths = set()
     if history is not None:

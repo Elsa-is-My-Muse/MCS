@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "languages": {
+    "zh": {
+      "lang": "zh-CN",
+      "locale": "zh-CN",
+      "other_label": "English",
+      "portal_text": {
+        "P001": "MCS 入门、SECC / EVCC 厂商对照、资料来源与原创离线软件实验台；不包含硬件或标准全文。",
+        "P002": "MCS · 软件与资料库",
+        "P003": "软件与原创资料 · 保留来源",
+        "P004": "软件导航",
+        "P005": "01　MCS 项目总览",
+        "P006": "02　MCS 资料与源码",
+        "P007": "↗　打开可操作实验台",
+        "P008": "03　检查与导出",
+        "P009": "04　公开文档阅读",
+        "P010": "05　参与与路线图",
+        "P011": "软件专用公开副本",
+        "P012": "Python 3.10+ · 仅标准库",
+        "P013": "不包含图纸、BOM、引脚数据、设计生成器或标准全文。",
+        "P014": "页面不执行命令，",
+        "P015": "不连接设备。",
+        "P016": "MCS 参考资料 / Software lab & source-linked notes",
+        "P017": "查阅 MCS 资料，",
+        "P018": "动手运行软件。",
+        "P019": "MCS 入门、SECC / EVCC 厂商对照和可追溯的原文入口，配合离线实验台、Python 源码与三种合成场景。市场资料核对日期：2026-12-04。",
+        "P020": "打开软件实验台 ↗",
+        "P021": "查看 SECC / EVCC 厂商",
+        "P022": "合成事件驱动离线模型与可见结果的示意",
+        "P023": "合成 JSON / 手动事件",
+        "P024": "输入 → 状态 → 结果",
+        "P025": "曲线 / 日志 / JSON",
+        "P026": "真实范围：",
+        "P027": "本次新增的是原创离线教学模型与开发资料，不是现成充电固件或完整协议栈；状态与参数不代表标准或设备。硬件、派生设计数据、标准与旧混合门户均不公开；公共许可不授权私有材料。",
+        "P028": "3 种可运行场景",
+        "P029": "正常 / 限功率 / 故障恢复",
+        "P030": "__PUBLIC_COUNT__ 个文件",
+        "P031": "显式白名单限定公开范围",
+        "P032": "0 第三方包",
+        "P033": "Python 标准库即可运行",
+        "P034": "可逐步操作",
+        "P035": "纯模拟，无协议与设备连接",
+        "P036": "MCS 资料与可运行的软件",
+        "P037": "从厂商对照回到原文，或运行离线示例学习；资料保留证据等级和待核实状态。",
+        "P038": "搜索软件资料",
+        "P039": "搜索吉瓦特、凯迈、SECC、EVCC、源码……",
+        "P040": "资料分类",
+        "P041": "全部资料",
+        "P042": "源码与示例",
+        "P043": "MCS 与文档",
+        "P044": "协作与发布",
+        "P045": "先检查，再从干净目录公开",
+        "P046": "GitHub 提交步骤",
+        "P047": "公开范围的三道约束",
+        "P048": "显式白名单，不递归收集资料",
+        "P049": "范围控制",
+        "P050": "私有链接 / CAD / 归档文件拒绝",
+        "P051": "自动检查",
+        "P052": "只复制许可公开的文件",
+        "P053": "干净导出",
+        "P054": "源码、文档、注释与历史审查",
+        "P055": "人工确认",
+        "P056": "自动检查不是完整的版权、保密或历史审计。不要在混合工作目录根部启动文件服务器；HTTP 预览只服务导出目录。",
+        "P057": "复制命令，在本机终端运行",
+        "P058": "复制",
+        "P059": "输出 dist/mcs-software-public/ 及 ZIP；只从此目录提交 GitHub。页面不能执行命令或控制设备。",
+        "P060": "软件文档",
+        "P061": "全部文档 ",
+        "P062": "选择公开文档",
+        "P063": "打开原始文件 ↗",
+        "P064": "贡献可复现的软件改进",
+        "P065": "贡献指南",
+        "P066": "先跑通示例",
+        "P067": "浏览器操作或 Python 命令。",
+        "P068": "看懂模型",
+        "P069": "状态、计算、输入与失败路径。",
+        "P070": "添加回归",
+        "P071": "合成场景与可比较结果。",
+        "P072": "守住边界",
+        "P073": "不公开硬件，不夸大协议能力。",
+        "P074": "MCS Software & Reference Library · 软件 MIT / 原创文档 CC-BY-4.0 · 不包含硬件授权",
+        "P075": "许可范围",
+        "P076": "公开边界",
+        "P077": "交互需要 JavaScript，也可直接阅读 ",
+        "P078": "项目说明",
+        "P079": " 与 ",
+        "P080": "软件文档导航"
+      },
+      "portal_ui": {
+        "categories": {
+          "software": "SOFTWARE / 源码与示例",
+          "docs": "DOCUMENTATION / 文档",
+          "project": "PROJECT / 发布"
+        },
+        "empty": "没有匹配资料，试试其他关键词。",
+        "copy": "复制",
+        "copied": "已复制",
+        "copy_prompt": "请手动复制命令："
+      },
+      "resources": [
+        {
+          "category": "docs",
+          "title": "MCS 入门与软件学习路线",
+          "description": "分清 MCS、SECC、EVCC 与软件边界，从离线模型继续阅读真实产品资料。",
+          "tags": "MCS 兆瓦 SECC EVCC 入门 学习",
+          "links": [
+            {
+              "label": "MCS 入门",
+              "path": "docs/MCS_OVERVIEW.md"
+            }
+          ]
+        },
+        {
+          "category": "docs",
+          "title": "MCS SECC / EVCC 厂商资料",
+          "description": "2026-12-04 核对：吉瓦特、ADVANTICS、Vector 等；角色、交付状态和凯迈等待核实线索分开记录。",
+          "tags": "MCS 厂商 吉瓦特 凯迈 SECC EVCC 市场 选型",
+          "links": [
+            {
+              "label": "厂商对照",
+              "path": "docs/MCS_CONTROLLERS.md"
+            },
+            {
+              "label": "结构化记录",
+              "path": "docs/data/mcs_controllers.json"
+            }
+          ]
+        },
+        {
+          "category": "docs",
+          "title": "厂商原文入口与来源记录",
+          "description": "17 项来源；原创摘要与外链，不附标准、图纸或公众号全文。",
+          "tags": "来源 微信 公众号 链接 证据",
+          "links": [
+            {
+              "label": "来源与更新方法",
+              "path": "docs/MCS_SOURCES.md"
+            }
+          ]
+        },
+        {
+          "category": "software",
+          "title": "先运行：可视化离线实验台",
+          "description": "可点击操作，不只是文档。逐步回放、手动事件、状态、模拟功率曲线与事件表。",
+          "tags": "demo 仿真 模拟 可视化 浏览器 状态机",
+          "links": [
+            {
+              "label": "打开实验台",
+              "path": "software/demo.html"
+            },
+            {
+              "label": "十分钟上手",
+              "path": "software/QUICKSTART.md"
+            }
+          ]
+        },
+        {
+          "category": "software",
+          "title": "可运行的 Python 源码",
+          "description": "标准库实现：严格输入验证、确定性事件模型、模拟计量与 JSON 命令行报告。",
+          "tags": "源码 code python API CLI",
+          "links": [
+            {
+              "label": "源码文件",
+              "path": "software/mcs_demo.py"
+            },
+            {
+              "label": "API 与设计说明",
+              "path": "software/ARCHITECTURE.md"
+            }
+          ]
+        },
+        {
+          "category": "software",
+          "title": "三种可复现场景",
+          "description": "正常、限功率、故障恢复，全部为原创虚构数据。提供实际输入与参考最终结果。",
+          "tags": "JSON 示例 samples 故障 恢复",
+          "links": [
+            {
+              "label": "输入格式与场景",
+              "path": "software/SCENARIO_FORMAT.md"
+            },
+            {
+              "label": "参考结果 JSON",
+              "path": "software/examples/expected_results.json"
+            }
+          ]
+        },
+        {
+          "category": "software",
+          "title": "理解状态机与计算",
+          "description": "6 个自定义教学状态、7 类事件、功率取最小值、能量累计和失败原子性。",
+          "tags": "架构 architecture 状态机 energy",
+          "links": [
+            {
+              "label": "设计说明",
+              "path": "software/ARCHITECTURE.md"
+            }
+          ]
+        },
+        {
+          "category": "software",
+          "title": "测试与已知限制",
+          "description": "模型、数值与时间边界、故障恢复、JSON 输入和命令行回归；不是协议认证。",
+          "tags": "unittest regression test 单元测试",
+          "links": [
+            {
+              "label": "测试说明",
+              "path": "software/TESTING.md"
+            },
+            {
+              "label": "测试源码",
+              "path": "tests/test_mcs_demo.py"
+            }
+          ]
+        },
+        {
+          "category": "docs",
+          "title": "真实盘点：有什么、缺什么",
+          "description": "上一版以发布工具为主；本次补充独立教学示例。仍然没有真实充电固件、协议栈或设备连接。",
+          "links": [
+            {
+              "label": "真实资料盘点",
+              "path": "docs/SOFTWARE_INVENTORY.md"
+            },
+            {
+              "label": "软件目录",
+              "path": "software/README.md"
+            }
+          ]
+        },
+        {
+          "category": "docs",
+          "title": "完整软件资料导航",
+          "description": "按上手、设计、输入输出、测试、维护组织阅读，不用在规范文件里寻找软件内容。",
+          "links": [
+            {
+              "label": "全部资料入口",
+              "path": "docs/README.md"
+            }
+          ]
+        },
+        {
+          "category": "software",
+          "title": "维护工具：检查与干净导出",
+          "description": "显式公开清单驱动检查、门户生成与独立副本导出；不读取私有设计。",
+          "links": [
+            {
+              "label": "开发指南",
+              "path": "docs/DEVELOPMENT.md"
+            },
+            {
+              "label": "公开白名单",
+              "path": "PUBLIC_FILES.json"
+            }
+          ]
+        },
+        {
+          "category": "docs",
+          "title": "运行结果与交付记录",
+          "description": "区分先前工具验证与本次软件验证，记录实际执行结果与尚未完成项。",
+          "links": [
+            {
+              "label": "交付记录",
+              "path": "docs/DELIVERY_REPORT.md"
+            }
+          ]
+        },
+        {
+          "category": "project",
+          "title": "GitHub 仅软件发布",
+          "description": "只提交干净导出目录；硬件、标准全文、旧混合资料继续不公开。",
+          "links": [
+            {
+              "label": "发布步骤",
+              "path": "docs/GITHUB_PUBLISHING.md"
+            },
+            {
+              "label": "公开范围",
+              "path": "docs/PUBLIC_SCOPE.md"
+            }
+          ]
+        },
+        {
+          "category": "project",
+          "title": "贡献与软件路线图",
+          "description": "优先可复现软件改进；不把教学模拟器包装成完整充电实现。",
+          "links": [
+            {
+              "label": "贡献指南",
+              "path": "CONTRIBUTING.md"
+            },
+            {
+              "label": "路线图",
+              "path": "ROADMAP.md"
+            }
+          ]
+        },
+        {
+          "category": "project",
+          "title": "许可、安全与真实边界",
+          "description": "MIT 软件与 CC-BY-4.0 原创说明仅覆盖公开文件，不授权私有资料或实际设备应用。",
+          "links": [
+            {
+              "label": "许可范围",
+              "path": "LICENSES/README.md"
+            },
+            {
+              "label": "安全限制",
+              "path": "SAFETY.md"
+            }
+          ]
+        }
+      ],
+      "demo_text": {
+        "D001": "MCS · 离线软件实验台",
+        "D002": "看得见、跑得动的软件实验台",
+        "D003": "可逐步执行的事件模型 · 模拟功率与能量 · 故障恢复 · JSON 运行记录",
+        "D004": "纯本地 · 无网络 · 无设备连接",
+        "D005": "← 返回资料首页",
+        "D006": "操作说明",
+        "D007": "场景格式",
+        "D008": "源码设计",
+        "D009": "这是原创教学模型，不是真实 MCS 协议栈。",
+        "D010": "状态、事件、功率上限和参数均为虚构示例，不表示标准规定、设备能力或安全阈值。停止和故障只修改内存中的数值，不能保护或控制任何真实设备。",
+        "D011": "01 / 选择可复现的场景",
+        "D012": "内置 JSON 示例",
+        "D013": "正常演示：8 kW × 120 秒",
+        "D014": "限功率：请求 8 kW，供给上限 6 kW",
+        "D015": "故障 → 复位 → 再次运行",
+        "D016": "载入 / 从头开始",
+        "D017": "执行下一步",
+        "D018": "回放整个场景",
+        "D019": "查看这个场景的 JSON",
+        "D020": "当前内置场景 JSON",
+        "D021": "02 / 手动操作模型",
+        "D022": "模拟供给上限 / kW",
+        "D023": "模拟接收上限 / kW",
+        "D024": "模拟请求功率 / kW",
+        "D025": "每次推进秒数",
+        "D026": "按输入创建新运行",
+        "D027": "供给 / 接收上限仅在创建新运行时生效；会清空本次记录。手动事件会退出预设逐步回放。",
+        "D028": "连接",
+        "D029": "就绪",
+        "D030": "开始",
+        "D031": "推进时间",
+        "D032": "停止",
+        "D033": "注入模拟故障",
+        "D034": "复位",
+        "D035": "03 / 当前结果",
+        "D036": "模拟功率 / kW",
+        "D037": "累计运行时间 / s",
+        "D038": "累计能量 / kWh",
+        "D039": "模拟功率随累计运行时间变化；精确数据见下方事件表",
+        "D040": "横轴：累计运行时间（秒），只由 tick 事件增加；纵轴：模拟功率（kW）。复位不清空累计统计。显示值做格式化，计算不额外取整。",
+        "D041": "查看 / 复制完整运行结果 JSON",
+        "D042": "完整运行结果 JSON",
+        "D043": "在文本框内全选并复制；Python 命令行版可将相同结构写入新文件。",
+        "D044": "对应的 Python 命令",
+        "D045": "04 / 逐事件运行记录",
+        "D046": "事件",
+        "D047": "状态变化",
+        "D048": "请求 kW",
+        "D049": "模拟 kW",
+        "D050": "累计 s",
+        "D051": "能量 kWh",
+        "D052": "故障标记",
+        "D053": "请启用 JavaScript 运行教学模型，或使用 Python 命令行版：python -m software.mcs_demo",
+        "D054": "软件 MIT · 原创说明 CC-BY-4.0 · 不包含硬件、标准全文、驱动或协议实现 · ",
+        "D055": "测试与限制"
+      },
+      "demo_ui": {
+        "locale": "zh-CN",
+        "detail": "状态：{state} · 本次供给上限 {source} kW / 接收上限 {receiver} kW",
+        "fault": " · 故障：{reason}",
+        "progress": "已执行 {cursor} / {total} 个事件",
+        "manual": "手动运行中；重新载入预设可恢复逐步回放。",
+        "loaded": "已载入预设；点击“执行下一步”观察变化。",
+        "executed": "已执行事件 {cursor}：{event}",
+        "complete": "场景回放完成；结果只属于离线模型。",
+        "created": "新运行已创建；从“连接”开始。",
+        "event": "已执行手动事件：{event}"
+      }
+    },
+    "en": {
+      "lang": "en",
+      "locale": "en-US",
+      "other_label": "中文",
+      "portal_text": {
+        "P001": "MCS introduction, SECC / EVCC manufacturer survey, sources and an original offline software lab.",
+        "P002": "MCS · Software & Reference Library",
+        "P003": "Software & original notes · With sources",
+        "P004": "Software navigation",
+        "P005": "01  Project overview",
+        "P006": "02  References & source code",
+        "P007": "↗  Open interactive lab",
+        "P008": "03  Checks & export",
+        "P009": "04  Document reader",
+        "P010": "05  Contribute & roadmap",
+        "P011": "Software-only public copy",
+        "P012": "Python 3.10+ · Standard library",
+        "P013": "No drawings, BOMs, pin data, design generators or full standards.",
+        "P014": "The page copies commands;",
+        "P015": "it has no device connection.",
+        "P016": "MCS references / Software lab & source-linked notes",
+        "P017": "Explore MCS references.",
+        "P018": "Run the software yourself.",
+        "P019": "Learn about MCS, compare SECC / EVCC claims and follow original sources. Try the offline lab, Python code and three synthetic scenarios. Market sources reviewed: 2026-12-04.",
+        "P020": "Open software lab ↗",
+        "P021": "Explore SECC / EVCC manufacturers",
+        "P022": "Synthetic events drive an offline model and visible results",
+        "P023": "Synthetic JSON / manual events",
+        "P024": "Input → state → result",
+        "P025": "Plot / log / JSON",
+        "P026": "Scope: ",
+        "P027": "This project provides an original offline teaching model and development notes. It has no charging firmware or complete protocol stack. States and parameters do not represent standards or equipment. Hardware, derived designs, standard text and the former mixed portal remain private; public licenses do not cover them.",
+        "P028": "3 runnable scenarios",
+        "P029": "Normal / power limit / fault recovery",
+        "P030": "__PUBLIC_COUNT__ public files",
+        "P031": "Explicit allowlist for publication",
+        "P032": "0 third-party packages",
+        "P033": "Runs with the Python standard library",
+        "P034": "Step through events",
+        "P035": "Simulation with no device connection",
+        "P036": "MCS references & runnable software",
+        "P037": "Follow manufacturer claims to their original sources or learn by running the examples. Evidence levels and unverified status are retained.",
+        "P038": "Search software and references",
+        "P039": "Search Gigawatt, Kaimai, SECC, EVCC, code…",
+        "P040": "Resource categories",
+        "P041": "All resources",
+        "P042": "Code & examples",
+        "P043": "MCS & documentation",
+        "P044": "Collaboration & publishing",
+        "P045": "Check, then publish a clean copy",
+        "P046": "GitHub publishing steps",
+        "P047": "Publication scope controls",
+        "P048": "Explicit allowlist for public files",
+        "P049": "Scope control",
+        "P050": "Private links, CAD and archives rejected",
+        "P051": "Automated checks",
+        "P052": "Copy only approved public files",
+        "P053": "Clean export",
+        "P054": "Review code, docs, comments and history",
+        "P055": "Human review",
+        "P056": "Automated checks are not a complete rights, confidentiality or history audit. Serve only the clean export when previewing over HTTP.",
+        "P057": "Copy commands to your local terminal",
+        "P058": "Copy",
+        "P059": "Export produces dist/mcs-software-public/ and a ZIP. Publish from that directory. This page cannot execute commands or control equipment.",
+        "P060": "Software documentation",
+        "P061": "All documents ",
+        "P062": "Choose a public document",
+        "P063": "Open source document ↗",
+        "P064": "Contribute reproducible improvements",
+        "P065": "Contribution guide",
+        "P066": "Run the examples",
+        "P067": "Use the browser or Python CLI.",
+        "P068": "Understand the model",
+        "P069": "States, calculations, inputs and failures.",
+        "P070": "Add regression coverage",
+        "P071": "Synthetic scenarios and comparable results.",
+        "P072": "Respect the scope",
+        "P073": "Keep hardware private and claims accurate.",
+        "P074": "MCS Software & Reference Library · Code: MIT / Original docs: CC-BY-4.0 · No hardware license",
+        "P075": "License scope",
+        "P076": "Public scope",
+        "P077": "Interactive features require JavaScript. You can also read the ",
+        "P078": "project README",
+        "P079": " and ",
+        "P080": "documentation index"
+      },
+      "portal_ui": {
+        "categories": {
+          "software": "SOFTWARE / Code & examples",
+          "docs": "DOCUMENTATION / References",
+          "project": "PROJECT / Publishing"
+        },
+        "empty": "No resources match. Try another search.",
+        "copy": "Copy",
+        "copied": "Copied",
+        "copy_prompt": "Copy the command manually:"
+      },
+      "resources": [
+        {
+          "category": "docs",
+          "title": "MCS introduction & learning path",
+          "description": "Understand MCS, SECC, EVCC and the software scope; move from the offline model to real product sources.",
+          "tags": "MCS introduction SECC EVCC learning",
+          "links": [
+            {
+              "label": "MCS introduction",
+              "path": "docs/MCS_OVERVIEW.md"
+            }
+          ]
+        },
+        {
+          "category": "docs",
+          "title": "MCS SECC / EVCC manufacturers",
+          "description": "Reviewed 2026-12-04: Gigawatt, ADVANTICS, Vector and others. Roles, delivery evidence and unverified Kaimai leads are recorded separately.",
+          "tags": "MCS manufacturer Gigawatt Kaimai 吉瓦特 凯迈 SECC EVCC market",
+          "links": [
+            {
+              "label": "Manufacturer survey",
+              "path": "docs/MCS_CONTROLLERS.md"
+            },
+            {
+              "label": "Structured records",
+              "path": "docs/data/mcs_controllers.json"
+            }
+          ]
+        },
+        {
+          "category": "docs",
+          "title": "Original sources & evidence registry",
+          "description": "17 sources with original summaries and external links. No standard text, drawings or complete WeChat articles.",
+          "tags": "source WeChat evidence references",
+          "links": [
+            {
+              "label": "Sources & updates",
+              "path": "docs/MCS_SOURCES.md"
+            }
+          ]
+        },
+        {
+          "category": "software",
+          "title": "Start here: interactive offline lab",
+          "description": "Step through events, operate manual controls and inspect states, simulated power curves and event tables.",
+          "tags": "demo simulation visualization browser state machine",
+          "links": [
+            {
+              "label": "Open the lab",
+              "path": "software/demo.html"
+            },
+            {
+              "label": "Quick start",
+              "path": "software/QUICKSTART.md"
+            }
+          ]
+        },
+        {
+          "category": "software",
+          "title": "Runnable Python source",
+          "description": "Standard-library implementation with strict validation, deterministic events, simulated accounting and JSON CLI reports.",
+          "tags": "code python API CLI",
+          "links": [
+            {
+              "label": "Source code",
+              "path": "software/mcs_demo.py"
+            },
+            {
+              "label": "Architecture & API",
+              "path": "software/ARCHITECTURE.md"
+            }
+          ]
+        },
+        {
+          "category": "software",
+          "title": "Three reproducible scenarios",
+          "description": "Normal, power-limited and fault-recovery runs use original synthetic data. Actual inputs and expected final summaries are included.",
+          "tags": "JSON samples fault recovery scenarios",
+          "links": [
+            {
+              "label": "Scenario format",
+              "path": "software/SCENARIO_FORMAT.md"
+            },
+            {
+              "label": "Expected results JSON",
+              "path": "software/examples/expected_results.json"
+            }
+          ]
+        },
+        {
+          "category": "software",
+          "title": "Understand states & calculations",
+          "description": "Six custom teaching states, seven events, minimum power calculation, energy integration and atomic rejection.",
+          "tags": "architecture state energy",
+          "links": [
+            {
+              "label": "Design notes",
+              "path": "software/ARCHITECTURE.md"
+            }
+          ]
+        },
+        {
+          "category": "software",
+          "title": "Tests & known limits",
+          "description": "Regression coverage for states, numeric limits, time, fault recovery, JSON and CLI. No protocol certification.",
+          "tags": "unittest regression test",
+          "links": [
+            {
+              "label": "Testing guide",
+              "path": "software/TESTING.md"
+            },
+            {
+              "label": "Model tests",
+              "path": "tests/test_mcs_demo.py"
+            }
+          ]
+        },
+        {
+          "category": "docs",
+          "title": "Inventory: available & missing",
+          "description": "The project now includes an independent teaching example. Real charging firmware, protocol stacks and equipment connections are absent.",
+          "links": [
+            {
+              "label": "Software inventory",
+              "path": "docs/SOFTWARE_INVENTORY.md"
+            },
+            {
+              "label": "Software directory",
+              "path": "software/README.md"
+            }
+          ],
+          "tags": "inventory software scope"
+        },
+        {
+          "category": "docs",
+          "title": "Complete documentation index",
+          "description": "Read by task: quick start, design, input/output, testing and maintenance.",
+          "links": [
+            {
+              "label": "Documentation index",
+              "path": "docs/README.md"
+            }
+          ],
+          "tags": "documentation navigation"
+        },
+        {
+          "category": "software",
+          "title": "Maintenance: checks & clean export",
+          "description": "An explicit public allowlist drives checks, portal generation and clean export without reading private designs.",
+          "links": [
+            {
+              "label": "Development guide",
+              "path": "docs/DEVELOPMENT.md"
+            },
+            {
+              "label": "Public allowlist",
+              "path": "PUBLIC_FILES.json"
+            }
+          ],
+          "tags": "development maintain export allowlist"
+        },
+        {
+          "category": "docs",
+          "title": "Validation & delivery record",
+          "description": "Actual results distinguish earlier publication-tool validation from later software work and outstanding items.",
+          "links": [
+            {
+              "label": "Delivery record",
+              "path": "docs/DELIVERY_REPORT.md"
+            }
+          ],
+          "tags": "delivery validation results"
+        },
+        {
+          "category": "project",
+          "title": "Software-only GitHub publication",
+          "description": "Publish a clean export. Hardware, full standards and the former mixed collection remain private.",
+          "links": [
+            {
+              "label": "Publishing steps",
+              "path": "docs/GITHUB_PUBLISHING.md"
+            },
+            {
+              "label": "Public scope",
+              "path": "docs/PUBLIC_SCOPE.md"
+            }
+          ],
+          "tags": "GitHub publish scope"
+        },
+        {
+          "category": "project",
+          "title": "Contribute & plan improvements",
+          "description": "Prioritize reproducible software work and retain the teaching model’s stated scope.",
+          "links": [
+            {
+              "label": "Contribution guide",
+              "path": "CONTRIBUTING.md"
+            },
+            {
+              "label": "Roadmap",
+              "path": "ROADMAP.md"
+            }
+          ],
+          "tags": "contribute roadmap"
+        },
+        {
+          "category": "project",
+          "title": "Licenses, safety & scope",
+          "description": "MIT code and CC-BY-4.0 original notes cover public files only, without granting rights to private material or equipment use.",
+          "links": [
+            {
+              "label": "License scope",
+              "path": "LICENSES/README.md"
+            },
+            {
+              "label": "Safety limits",
+              "path": "SAFETY.md"
+            }
+          ],
+          "tags": "license safety scope"
+        }
+      ],
+      "demo_text": {
+        "D001": "MCS · Offline Software Lab",
+        "D002": "Explore the software in action",
+        "D003": "Step through events · Simulated power & energy · Fault recovery · JSON reports",
+        "D004": "Local only · No network · No equipment connection",
+        "D005": "← Back to the library",
+        "D006": "Quick start",
+        "D007": "Scenario format",
+        "D008": "Architecture",
+        "D009": "This is an original teaching model with no real MCS protocol stack.",
+        "D010": "States, events, limits and parameters are fictional examples. They do not represent standard requirements, equipment capabilities or safety limits. Stop and fault only change values in memory and cannot protect or control equipment.",
+        "D011": "01 / Choose a reproducible scenario",
+        "D012": "Built-in JSON examples",
+        "D013": "Normal: 8 kW × 120 seconds",
+        "D014": "Power limit: 8 kW requested, 6 kW source limit",
+        "D015": "Fault → reset → run again",
+        "D016": "Load / restart",
+        "D017": "Next event",
+        "D018": "Replay scenario",
+        "D019": "View scenario JSON",
+        "D020": "Current built-in scenario JSON",
+        "D021": "02 / Operate the model manually",
+        "D022": "Simulated source limit / kW",
+        "D023": "Simulated receiver limit / kW",
+        "D024": "Simulated requested power / kW",
+        "D025": "Seconds per tick",
+        "D026": "Create new run",
+        "D027": "Source and receiver limits take effect when creating a new run, which clears its history. Manual events exit preset replay mode.",
+        "D028": "Connect",
+        "D029": "Ready",
+        "D030": "Start",
+        "D031": "Advance time",
+        "D032": "Stop",
+        "D033": "Inject simulated fault",
+        "D034": "Reset",
+        "D035": "03 / Current results",
+        "D036": "Simulated power / kW",
+        "D037": "Elapsed run time / s",
+        "D038": "Accumulated energy / kWh",
+        "D039": "Simulated power over elapsed run time; exact values are in the event table",
+        "D040": "Horizontal axis: elapsed run time in seconds, advanced only by tick events. Vertical axis: simulated power in kW. Reset preserves totals. Formatting does not round the calculations.",
+        "D041": "View / copy full report JSON",
+        "D042": "Full report JSON",
+        "D043": "Select and copy the text. The Python CLI can write the same report structure to a new file.",
+        "D044": "Equivalent Python command",
+        "D045": "04 / Event history",
+        "D046": "Event",
+        "D047": "State transition",
+        "D048": "Requested kW",
+        "D049": "Simulated kW",
+        "D050": "Elapsed s",
+        "D051": "Energy kWh",
+        "D052": "Fault reason",
+        "D053": "Enable JavaScript to run the teaching model, or use the Python CLI: python -m software.mcs_demo",
+        "D054": "Code: MIT · Original docs: CC-BY-4.0 · No hardware, standard text, drivers or protocol implementation · ",
+        "D055": "Testing & limits"
+      },
+      "demo_ui": {
+        "locale": "en-US",
+        "detail": "State: {state} · Source limit {source} kW / receiver limit {receiver} kW",
+        "fault": " · Fault: {reason}",
+        "progress": "Executed {cursor} / {total} events",
+        "manual": "Manual run; reload a preset to resume step replay.",
+        "loaded": "Preset loaded. Click “Next event” to observe the changes.",
+        "executed": "Executed event {cursor}: {event}",
+        "complete": "Replay complete. These results belong only to the offline model.",
+        "created": "New run created. Begin with “Connect”.",
+        "event": "Executed manual event: {event}"
+      }
+    }
+  }
+}

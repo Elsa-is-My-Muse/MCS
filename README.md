@@ -1,8 +1,14 @@
 # MCS Software & Reference Library
 
+[English](README.en.md)
+
 **MCS 软件学习、离线实验台与带来源的 SECC / EVCC 市场资料。** 只公开软件、合成示例、原创摘要及链接；硬件设计、标准全文与未经授权的厂商附件继续留在本地。
 
-[English](README.en.md) · [在线可视化资料库](https://elsa-is-my-muse.github.io/MCS/) · [GitHub 仓库](https://github.com/Elsa-is-My-Muse/MCS) · [离线首页](index.html) · [十分钟上手](software/QUICKSTART.md)
+[在线可视化资料库](https://elsa-is-my-muse.github.io/MCS/) · [GitHub 仓库](https://github.com/Elsa-is-My-Muse/MCS) · [离线首页](index.html) · [十分钟上手](software/QUICKSTART.md)
+
+## 中英文入口
+
+[中文门户](index.html) / [English portal](index.en.html) · [中文实验台](software/demo.html) / [English lab](software/demo.en.html)。全部 22 组主要文档都有英文配套，门户切换语言会打开对应文档。两种实验台共用模型与合成场景，报告 JSON 字段不随语言变化。
 
 ## 这个项目现在有什么用
 

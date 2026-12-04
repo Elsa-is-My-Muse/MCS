@@ -1,11 +1,11 @@
 name: 软件改进 / Proposal
-description: 提出软件工具、测试或原创说明的改进。
+description: 软件、测试、原创资料或翻译建议 / Software, tests, original notes or translation
 title: "[Proposal] "
 body:
   - type: textarea
     id: proposal
     attributes:
-      label: 问题、建议方案与验证方式
-      description: 不包含私有设计或标准材料；尚未实现的业务功能应说明边界。
+      label: 问题、方案与验证方法 / Problem, proposal and validation
+      description: 不引用私有设计或标准正文；新来源请附原文链接与日期。 / Omit private designs and standard text; include original links and dates for new sources.
     validations:
       required: true

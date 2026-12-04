@@ -1,5 +1,7 @@
 # 软件开发指南
 
+[English](DEVELOPMENT.en.md)
+
 ## 环境
 
 Python **3.10+**，全部工具只用标准库，无需 KiCad、PDF 库、编译器、设备、标准全文或私有硬件资料。Git 仅用于提交/历史检查；从 ZIP 解压也可进行纯软件检查与测试。
@@ -24,15 +26,19 @@ python tools/build_portal.py --check
 
 检查包含公开白名单、文件类型、私有材料特征、链接目标、生成门户同步和 Git 跟踪范围。不执行设备操作，不运行硬件相关生成器，不验证任何充电能力。
 
-## 维护可视化门户
+## 维护中英文资料与页面
 
-编辑公开 Markdown 或 `tools/portal_template.html` 后运行：
+中文文档保留原 `.md` 路径，英文版本使用 `.en.md`。两种语言必须同步技术结论、限制、来源链接和日期；模型 JSON 字段、事件名称、型号和来源 ID 不翻译。
+
+`tools/portal_template.html`、`tools/demo_template.html` 与 `tools/translations.json` 为共用模板和翻译目录，生成中文 `index.html`、英文 `index.en.html` 以及 `software/demo.html`、`software/demo.en.html`。两个实验台共用模型代码，嵌入同一批合成场景。修改公开文档、模板或翻译后运行：
 
 ```sh
 python tools/build_portal.py
 ```
 
-生成器只从 `PUBLIC_FILES.json` 的文档条目读取，不遍历私有目录。输出根目录 `index.html` 可直接双击打开，无 CDN、后台、登录或联网要求。网页支持分类、搜索、文档切换和命令复制，**不运行本机命令**。
+生成器只读取显式白名单，不遍历私有目录。四个页面都可以直接打开；资源搜索、分类、阅读按钮、实验台控制和状态提示按所选语言显示。门户切换语言时打开对应文档；实验台切换语言会创建新运行。网页只复制命令，不执行本机命令。
+
+翻译与原文应放在同一 PR。更新市场 JSON 时同步 `_en` 字段，保留共享证据、交付阶段与核对日期；单纯翻译不代表重新核实产品。添加公开页面后更新白名单，并运行生成检查与回归测试。
 
 ## 导出独立公开副本
 

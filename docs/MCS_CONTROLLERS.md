@@ -1,5 +1,7 @@
 # 支持 MCS 的 SECC / EVCC 厂商资料
 
+[English](MCS_CONTROLLERS.en.md)
+
 核对日期：**2026-12-04**。这是带来源的市场资料索引，不是排名或采购推荐。所有条目均未由本项目独立实测；“厂商确认”只表示已找到厂商公开声明。型号和交付状态应以实际报价及对应版本为准。
 
 [机器可读记录](data/mcs_controllers.json) 提供每个条目的角色、证据等级、供货状态、核对日期和来源 ID。相关名词见 [MCS 入门](MCS_OVERVIEW.md)，详细来源与维护规则见 [来源记录](MCS_SOURCES.md)。
