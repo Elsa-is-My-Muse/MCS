@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "fault-recovery-demo",
+  "config": {
+    "source_limit_kw": 12,
+    "receiver_limit_kw": 9
+  },
+  "events": [
+    {
+      "type": "connect"
+    },
+    {
+      "type": "ready"
+    },
+    {
+      "type": "start",
+      "requested_power_kw": 8
+    },
+    {
+      "type": "tick",
+      "seconds": 30
+    },
+    {
+      "type": "fault",
+      "reason": "synthetic-demo-fault"
+    },
+    {
+      "type": "reset"
+    },
+    {
+      "type": "connect"
+    },
+    {
+      "type": "ready"
+    },
+    {
+      "type": "start",
+      "requested_power_kw": 4
+    },
+    {
+      "type": "tick",
+      "seconds": 60
+    },
+    {
+      "type": "stop"
+    }
+  ]
+}

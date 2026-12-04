@@ -1,0 +1,36 @@
+# Private source materials and all prior mixed software/hardware deliverables.
+/local-only/
+/hardware/
+/software/interfaces/
+/software/tools/export_interfaces.py
+# Block standards and archives wherever they are placed. Public releases use an explicit allowlist.
+*.[pP][dD][fF]
+*.[zZ][iI][pP]
+*.7z
+*.rar
+*.docx
+*.kicad_*
+*.asc
+*.gerber
+*.gbr
+# Local generated output and caches.
+/dist/
+/build/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

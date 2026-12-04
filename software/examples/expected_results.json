@@ -1,0 +1,26 @@
+{
+  "fault_recovery": {
+    "state": "stopped",
+    "requested_power_kw": 0.0,
+    "actual_power_kw": 0.0,
+    "elapsed_seconds": 90.0,
+    "energy_kwh": 0.13333333333333333,
+    "fault_reason": ""
+  },
+  "normal_session": {
+    "state": "stopped",
+    "requested_power_kw": 0.0,
+    "actual_power_kw": 0.0,
+    "elapsed_seconds": 120.0,
+    "energy_kwh": 0.26666666666666666,
+    "fault_reason": ""
+  },
+  "power_limited": {
+    "state": "stopped",
+    "requested_power_kw": 0.0,
+    "actual_power_kw": 0.0,
+    "elapsed_seconds": 300.0,
+    "energy_kwh": 0.5,
+    "fault_reason": ""
+  }
+}
